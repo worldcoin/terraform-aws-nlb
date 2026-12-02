@@ -28,7 +28,7 @@ output "ssl_policy" {
 
 output "sg_nlb_id" {
   description = "The module-created security group ID, or null when creation is disabled."
-  value       = try(aws_security_group.nlb[0].id, null)
+  value       = var.create_security_group ? aws_security_group.nlb[0].id : null
 }
 
 output "sg_egress_rules" {
