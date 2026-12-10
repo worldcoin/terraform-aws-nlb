@@ -47,8 +47,6 @@ updates:
       default-days: 2
     commit-message:
       prefix: "chore(terraform)"
-    registries:
-      - git-terraform-modules
     groups:
       terraform-patch:
         patterns: ["*"]
